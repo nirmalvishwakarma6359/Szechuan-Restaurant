@@ -9,8 +9,6 @@ backend/node_modules/
 .env.*
 !.env.example
 
-# React production build
-frontend/build/
 
 # Logs
 *.log
